@@ -1,7 +1,7 @@
 ## 💡 Feature Requests
 
 If you have an idea that could improve **PDL**, we’d love to hear it!  
-To submit a Feature Request, simply **create a new issue** in this repository and **tag it with “Feature Request”**.  
+To submit a Feature Request, simply **create a new issue** in this repository and **start the issue name with “Feature Request: ”**.  
 
 Be sure to include:
 - A short **description** of the feature  
