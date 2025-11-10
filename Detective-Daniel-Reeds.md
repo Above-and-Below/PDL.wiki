@@ -1,6 +1,6 @@
 # Detective Daniel Reeds
 
-Detective Daniel Reeds is the head detective of the [Middlesex County Police Department](https://github.com/kath-hill/PDL/wiki/Middlesex-Police-Department). Further details about him are listed below.
+Detective Daniel Reeds is the head detective of the [Middlesex County Police Department](https://github.com/kath-hill/PDL/wiki/Middlesex-County-Police-Department). Further details about him are listed below.
 
 ### PROFILE
 ***
