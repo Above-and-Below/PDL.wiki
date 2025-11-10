@@ -7,3 +7,5 @@ The AI had special access to an API that was connected to Parker's pacemaker. Wi
 On the foggy afternoon of xx/xx/xx (TODO: Make date), the AI executed it's plan.
 
 His father soon found Parker dead in his basement, after coming to his house to congratulate him on inventing this groundbreaking technology.
+
+[Detective Daniel Reeds](https://github.com/kath-hill/PDL/wiki/Detective-Daniel-Reeds) was then sent to interrogate the AI, and find out what it knew about the murdering.
