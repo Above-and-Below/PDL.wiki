@@ -1,2 +1,8 @@
-Welcome to the PDL wiki!
-Here's where I'm putting story and character lore. It's a figure-it-out-as-I-go situation. You'll be just as surprised as I am when new stuff is added.
+## Welcome to the PDL wiki!
+
+Here's where we're putting story and character lore.
+
+> [!IMPORTANT]
+> **There are game spoilers in this wiki!** Please proceed with caution if you haven’t completed PDL, as key plot details and endings are discussed throughout.
+
+This wiki contains the lore of all story characters, helpful information about contributing to the repository, and more!
