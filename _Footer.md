@@ -1,4 +1,5 @@
-***
 <div align="center">
-The PDL Public Wiki
+PDL Public Wiki Page
+
+**[Back to Home](../Home) | [Report an Issue](../../issues)**
 </div>
