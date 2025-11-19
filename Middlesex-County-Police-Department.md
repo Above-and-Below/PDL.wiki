@@ -2,4 +2,6 @@
 
 The Middlesex County Police Department is the workplace of important characters such as:
   - [Ms. B](https://github.com/kath-hill/PDL/wiki/Ms.-B) | Deputy Chief
-  - [Detective Daniel Reeds](https://github.com/kath-hill/PDL/wiki/Detective-Daniel-Reeds)
+  - [Detective Daniel Reeds](https://github.com/kath-hill/PDL/wiki/Detective-Daniel-Reeds) | (TODO: Make Detective Role)
+
+(TODO: Finish wiki page)
