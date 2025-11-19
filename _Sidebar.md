@@ -9,5 +9,5 @@
   - [Ms. B](https://github.com/kath-hill/PDL/wiki/Ms.-B)
 
 ### Useful Resources & Tutorials:
-  - [**How to make a Feature Request**](https://github.com/kath-hill/PDL/wiki/How-to-make-a-Feature-Request)
-  - [**How to request a Wiki change**](https://github.com/kath-hill/PDL/wiki/How-to-request-a-wiki-change)
+  - [How to make a Feature Request](https://github.com/kath-hill/PDL/wiki/How-to-make-a-Feature-Request)
+  - [**How to request a Wiki change**](https://github.com/kath-hill/PDL/wiki/How-to-request-a-Wiki-change)
