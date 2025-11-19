@@ -1,5 +1,5 @@
 <div align="center">
 PDL Public Wiki Page
 
-**[Back to Home](../Home) | [Report an Issue](../../issues)**
+**[Back to Home](https://github.com/kath-hill/PDL/wiki) | [Report an Issue](https://github.com/kath-hill/PDL/issues/new)**
 </div>
