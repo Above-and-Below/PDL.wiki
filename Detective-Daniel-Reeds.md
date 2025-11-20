@@ -2,7 +2,7 @@
 
 Detective Daniel Reeds is the head detective of the [Middlesex County Police Department](https://github.com/kath-hill/PDL/wiki/Middlesex-County-Police-Department). He is the protagonist of the game and acts according to the player's choices.
 
-### PROFILE
+### Profile
 ***
 
 ## **Appearance**
