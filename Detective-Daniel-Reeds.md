@@ -12,4 +12,4 @@ He wears a white button-up collared shirt underneath a beige trench coat with th
 
 (TODO: Complete "Traits")
 
-Daniel is a man hardened by his 21 years in the force. He is described as 'cynical and nihilistic' by Persephone
+Daniel is a man hardened by his 21 years in the force. He is described as 'cynical and nihilistic' by Persephone. 
